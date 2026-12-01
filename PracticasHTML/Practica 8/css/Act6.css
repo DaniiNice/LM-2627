@@ -1,0 +1,72 @@
+.fila {
+  margin-bottom: 25px;
+}
+
+.bandera {
+  display: inline-block;
+  width: 220px;
+  height: 140px;
+  border: 1px solid #444444;
+  margin: 0 12px;  
+  text-align: left;
+  font-family: Georgia;
+  font-size: 12px;
+  color: #000000;
+  box-sizing: border-box;
+}
+
+.colombia {
+  background: linear-gradient(
+    to bottom,
+    #ffff00 0% 33%,
+    #0000ff 33% 66%,
+    #ff0000 66% 100%
+  );
+}
+
+.alemania {
+  background: linear-gradient(
+    to bottom,
+    #000000 0% 33%,
+    #ff0000 33% 66%,
+    #ffff00 66% 100%
+  );
+}
+
+.polonia {
+  background: linear-gradient(
+    to bottom,
+    #ffffff 0% 50%,
+    #ff0000 50% 100%
+  );
+}
+
+.francia {
+  background: linear-gradient(
+    to right,
+    #ff0000 0% 33%,
+    #ffffff 33% 66%,
+    #0000ff 66% 100%
+  );
+}
+
+.italia {
+  background: linear-gradient(
+    to right,
+    #008000 0% 33%,
+    #ffffff 33% 66%,
+    #ff0000 66% 100%
+  );
+}
+
+.japon {
+  background: radial-gradient(
+    circle,
+    #ff0000 0% 34%,
+    #ffffff 34% 100%
+  );
+}
+
+span {
+    color: white;
+}

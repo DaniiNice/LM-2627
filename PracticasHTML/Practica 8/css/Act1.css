@@ -1,0 +1,46 @@
+figure {
+    margin: 0;
+}
+
+.imagenes {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+#Texto1 {
+    float: left;
+    width: 75%;
+    text-align: justify;
+}
+
+#p_texto1 {
+    text-align: center;
+    margin-top: 15px;
+}
+
+#imagen1 {
+    float: right;
+    width: 18%;
+}
+
+#separacion {
+    clear: both;
+    height: 30px;
+}
+
+#imagen2 {
+    float: left;
+    width: 22%;
+}
+
+#texto2 {
+    float: right;
+    width: 73%;
+    text-align: justify;
+}
+
+#p_texto2 {
+    text-align: center;
+    margin-top: 25px;
+}

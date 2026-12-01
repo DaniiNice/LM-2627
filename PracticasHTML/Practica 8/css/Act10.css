@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f4f2ec;
+    font-family: Georgia, serif;
+}
+
+.contenedor {
+    width: 660px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.view {
+    display: inline-block;
+    width: 300px;
+    height: 200px;
+    margin: 10px;
+    border: 8px solid #fff;
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    background: #fff;
+}
+
+/* Imagen de fondo en estado inicial */
+.view img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s linear;
+}
+
+/* Capa con fondo naranja oculto al cargar */
+.view .mask {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(219, 127, 8, 0.75);
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+}
+
+/* Desplazado titulo hacia arriba y oculto */
+.view h2 {
+    text-transform: uppercase;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.8);
+    margin-top: 20px;
+    transform: translateY(-100px);
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Desplazado parrafo hacia abajo y oculto */
+.view p {
+    font-style: italic;
+    font-size: 12px;
+    color: #fff;
+    padding: 12px 20px;
+    transform: translateY(100px);
+    opacity: 0;
+    transition: all 0.3s linear;
+}
+
+/* Oculto leer mas inicialmente con delay */
+.view a.info {
+    display: inline-block;
+    text-decoration: none;
+    padding: 7px 14px;
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    box-shadow: 0 0 2px #000;
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out 0.1s;
+}
+
+/* Zoom */
+.view:hover img {
+    transform: scale(1.15);
+}
+
+/* Muestra el fondo naranja progresivamente */
+.view:hover .mask {
+    opacity: 1;
+}
+
+/* Baja el titulo hasta su posicion original */
+.view:hover h2 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Sube el parrafo hasta su posicion original */
+.view:hover p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Muestra el enlace progresivamente */
+.view:hover a.info {
+    opacity: 1;
+}

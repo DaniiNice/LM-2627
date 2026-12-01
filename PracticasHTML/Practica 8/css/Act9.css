@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+}
+
+.escenario {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../imgs/campo.png');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Jugador colocado en el lado izquierdo del campo */
+.jugador {
+    position: absolute;
+    width: 160px;
+    bottom: 12%;
+    left: 10%;
+
+    /* Duración: 4s | Empieza al cargar | Se queda en su posición final */
+    animation-name: moverJugador;
+    animation-duration: 4s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+/* Balón colocado cerca de la red */
+.balon {
+    position: absolute;
+    width: 55px;
+    bottom: 42%;
+    left: 42%;
+    
+    /* Duración: 8s */
+    /* Delay de 4s para esperar a que llegue el jugador */
+    animation-name: moverBalon;
+    animation-duration: 4s;
+    animation-delay: 4s;
+    animation-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+    animation-fill-mode: forwards;
+}
+
+/* El jugador corre y salta hacia el balón */
+@keyframes moverJugador {
+    0% {
+        left: 10%;
+        bottom: 12%;
+    }
+    70% {
+        left: 35%;
+        bottom: 12%;
+    }
+    100% {
+        left: 38%;
+        bottom: 35%; /* Salto para rematar */
+    }
+}
+
+/* El balón cruza la red hacia el lado derecho */
+@keyframes moverBalon {
+    0% {
+        left: 42%;
+        bottom: 42%;
+    }
+    40% {
+        left: 55%;
+        bottom: 65%; /* Rebota en suelo en el campo contrario */
+    }
+    100% {
+        left: 76%;
+        bottom: 85%; /* Cae al suelo en el campo contrario */
+    }
+}

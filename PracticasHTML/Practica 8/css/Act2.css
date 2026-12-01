@@ -1,0 +1,44 @@
+#contenedor {
+    width: 80%;
+    max-width: 950px;
+}
+
+#cabecera {
+    font-size: 2em;
+    margin-bottom: 0,5em;
+}
+
+#menu {
+    margin-bottom: 4em;
+}
+
+#logo {
+    font-size: 25px;
+}
+
+li {
+    display: inline-block;
+    padding: 0px 18px;
+}
+
+li a {
+    text-decoration: none;
+}
+
+li a:hover {
+    color: black;
+}
+
+#contenido {
+    background-color: grey;
+    border: 2px solid red;
+}
+
+#contenido h2 {
+    font-family: Verdana;
+    color: rgb(238, 0, 0);
+}
+
+#contenido p {
+    color: white;
+}

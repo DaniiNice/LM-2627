@@ -1,0 +1,19 @@
+.caja {
+  width: 400px;
+  height: 150px;
+  background-color: #2b2d42;
+  border: 4px dotted #ef233c;
+  margin: 50px;
+  padding: 40px;
+  text-align: center;
+}
+
+.caja p {
+  font-family: 'Segoe UI';
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+  margin: 0px;
+  line-height: 150px;
+}

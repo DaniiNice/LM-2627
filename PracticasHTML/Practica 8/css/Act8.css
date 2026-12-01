@@ -1,0 +1,31 @@
+body {
+    font-family: Georgia;
+}
+
+.contenido {
+    width: 65%;
+    margin: 40px auto;
+}
+
+.contenido p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.redes-sociales {
+    position: fixed;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.redes-sociales a {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.redes-sociales img {
+    width: 40px;
+    height: 40px;
+    display: block;
+}

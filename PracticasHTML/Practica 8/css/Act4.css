@@ -1,0 +1,48 @@
+.contenedor {
+  text-align: center;
+}
+
+.fila {
+  margin-bottom: 25px;
+}
+
+.caja {
+  display: inline-block;
+  width: 200px;
+  height: 85px;
+  background-color: #444444;
+  color: #ffffff;
+  font-family: Georgia;
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 85px;
+  margin: 0 15px;
+}
+
+.caja-a {
+  border-bottom-right-radius: 55px;
+}
+
+.caja-b {
+  border-bottom-right-radius: 90px 30px;
+}
+
+.caja-c {
+  border-bottom-right-radius: 30px 65px;
+}
+
+.caja-d {
+  width: 230px;
+  border-radius: 15px 65px 15px 65px / 30px 45px 30px 45px;
+}
+
+.caja-e {
+  border-radius: 15px 10px 25px 15px / 20px 40px 15px 35px;
+}
+
+.caja-f {
+  width: 90px;
+  height: 90px;
+  line-height: 90px;
+  border-radius: 50%;
+}
