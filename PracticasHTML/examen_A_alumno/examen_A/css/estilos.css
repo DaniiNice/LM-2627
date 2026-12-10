@@ -1,0 +1,244 @@
+/* Ej1 1) */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 1.6rem;
+    color: #333333;
+    background-color: #FFF9EC;
+    margin: 0px;
+}
+
+/* Ej1 2) */
+h1 {
+    font-size: 4rem;
+    color: #740001;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.3rem;
+}
+
+/* Ej1 3) */
+.lema {
+    font-style: italic;
+    text-align: center;
+    color: rgba(136, 0, 0, 0.3);
+}
+
+/* Ej1 4) */
+h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #740001;
+}
+
+/* Ej1 5) */
+#catalogo p {
+    text-align: justify;
+    line-height: 1.5;
+}
+
+/* Ej1 6) */
+title {
+    color: #1A472A;
+    font-style: italic;
+}
+
+/* Ej2 1) */
+#menu {
+    list-style-type: none;
+    padding: 0px;
+    text-align: center;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+#menu li {
+    display: inline-block;
+}
+
+#menu a {
+    text-decoration: none;
+    color: #740001;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+}
+
+#menu a:hover {
+    color: white;
+    background-color: #740001;
+}
+
+/* Ej2 2) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #D3A625;
+    padding: 0.8rem;
+}
+
+thead {
+    background-color: #740001;
+    color: white;
+
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #F7EBD0;
+}
+
+td:last-child {
+    text-align: right;
+    font-weight: bold;
+}
+
+caption {
+    font-style: italic;
+    padding-top: 0.5rem;
+}
+
+/* Ej2 3) */
+.intro::first-letter {
+    font-size: 3rem;
+    color: #740001;
+    font-weight: bold;
+}
+
+/* Ej3 1) */
+main {
+    width: 90%;
+    max-width: 1000px;
+    justify-self: center;
+}
+
+/* Ej3 2) */
+.tarjeta {
+    float: inline-end;
+    width: 30%;
+    margin: 1.5%;
+    padding: 2rem;
+    border: 2px solid #D3A625;
+    background-color: white;
+}
+
+/* Ej3 3) */
+.etiqueta {
+    float: right;
+    background-color: #1A472A;
+    color: white;
+    font-weight: bold;
+}
+
+/* Ej3 4) */
+#saga {
+    display: inline-block;
+}
+
+/* Ej3 5) */
+#cabecera {
+    position: sticky;
+    justify-self: center;
+    z-index: 10;
+    padding-inline: 1rem;
+    width: 100%;
+}
+
+/* Ej3 6) */
+.precio {
+    font-size: 2.4rem;
+    font-weight: bold;
+    text-align: right;
+}
+
+/* Ej4 1) */
+#cabecera {
+    background: linear-gradient(
+    to right,
+    #FFF9EC,
+    #EED9A8
+);
+    box-shadow: 0px 2px 6px black;
+}
+
+/* Ej4 2) */
+.tarjeta {
+    border-radius: 1rem;
+    box-shadow: 0px, 4px, 8px black;
+}
+
+.etiqueta {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 5rem;
+    line-height: 80px;
+    text-align: center;
+}
+
+/* Ej4 3) */
+.tarjeta {
+    transition: transform 0.3s linear;
+}
+
+.tarjeta:hover {
+    transform: scale(105%);
+}
+
+/* Ej4 4) */
+@keyframes parpadeo {
+    0% {
+        opacity: 1;
+    }
+    25% {
+        opacity: 0.8;
+    }
+    50% {
+        opacity: 0.6;
+    }
+    75% {
+        opacity: 0.4;
+    }
+    100% {
+        opacity: 0.3;
+    }
+}
+
+section article:nth-child(4) {
+    animation-name: parpadeo;
+    animation-duration: 1s;
+    animation-direction: reverse;
+    animation-fill-mode: backwards;
+    animation-iteration-count: infinite;
+}
+
+/* Ej4 5) */
+.columnas {
+    column-count: 2;
+    column-gap: 3rem;
+    column-rule: 1px solid #D3A625;
+}
+
+/* Ej4 6) */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #740001;
+    color: white;
+}
+
+footer a {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: #D3A625;
+    color: white;
+    text-decoration: none;
+    border-radius: 2rem;
+    transition: background-color 0.3s linear;
+}
+
+footer a:hover {
+   background-color: #5C0001;
+}
