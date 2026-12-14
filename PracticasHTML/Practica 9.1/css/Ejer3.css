@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    width: 100%;
+    gap: 2px;
+}
+
+nav ul li {
+    flex: 1;
+    background-color: rgba(123, 198, 199, 0.8);
+    text-align: center;
+}
+
+nav ul li a {
+    display: block;
+    padding: 12px 0;
+    text-decoration: none;
+    color: black;
+}
+
+nav ul li a:hover {
+    background-color: rgba(123, 198, 199, 1);
+}
